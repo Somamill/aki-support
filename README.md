@@ -1,5 +1,11 @@
 # aki. support
 
+Support and privacy for aki., a Mac storage utility for reviewing large files and understanding disk usage.
+
+[Privacy policy](PRIVACY.md) · [Support issues](https://github.com/Somamill/aki-support/issues)
+
+**Documentation:** English · [日本語](OVERVIEW.ja.md) · [Deutsch](OVERVIEW.de.md)
+
 [![Privacy: Open](https://img.shields.io/badge/Privacy-Open-26374D?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Somamill/aki-support/blob/main/PRIVACY.md) [![Reddit: dot. apps](https://img.shields.io/badge/Reddit-dot.%20apps-AD3000?style=for-the-badge&logo=reddit&logoColor=white)](https://www.reddit.com/user/dot-app/)
 
 [Privacy](https://github.com/Somamill/aki-support/blob/main/PRIVACY.md) | [Reddit](https://www.reddit.com/user/dot-app/) | [Contact](#contact)
