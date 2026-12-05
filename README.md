@@ -1,5 +1,7 @@
 # aki. support
 
+<img src="https://raw.githubusercontent.com/Somamill/dot-brand-kit/main/products/icons/aki.webp" width="72" height="72" alt="">
+
 Support and privacy for aki., a Mac storage utility for reviewing large files and understanding disk usage.
 
 [Privacy policy](PRIVACY.md) · [Support issues](https://github.com/Somamill/aki-support/issues)
